@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Vashisth — Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Rahul Vashisth, a software engineer crafting elegant digital experiences with clean code. Explore projects, skills, and certifications." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Delayed Elegant Background Video ===== -->
+  <video class="bg-video-delayed" autoplay loop muted playsinline>
+    <!-- Abstract dark network/plexus looping video for an elegant tech vibe -->
+    <source src="https://assets.codepen.io/3364143/7btrrd.mp4" type="video/mp4" />
+  </video>
+
+  <!-- ===== Elegant Background Grid & Spotlight ===== -->
+  <div class="bg-grid"></div>
+  <div class="bg-spotlight" id="bgSpotlight"></div>
+
+  <!-- ===== Constellation Particles Canvas ===== -->
+  <canvas class="bg-canvas" id="bgCanvas"></canvas>
+
+  <!-- ===== Custom Cursor ===== -->
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__ring"></div>
+    <p class="preloader__text">Loading</p>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav__logo">R<span>.</span>V</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav__link" data-section="education">Education</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+        <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+<button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__progress" id="navProgress"></div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero section" id="hero">
+    <div class="container">
+      <div class="hero__content">
+        <p class="hero__greeting">I write code that works.</p>
+        <h1 class="hero__name">
+          Rahul<br /><span class="highlight">Vashisth</span>
+        </h1>
+        <h2 class="hero__title">B.Tech CSE · Full Stack Developer</h2>
+        <p class="hero__tagline">
+          Backend-focused engineer building systems that solve actual problems. 
+          I leverage Python, Node.js, and SQL to ship maintainable features without over-engineering.
+        </p>
+        <a href="#projects" class="hero__cta" id="heroCta">
+          View My Work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero__scroll" id="heroScroll">
+      <div class="hero__scroll-line"></div>
+      <span class="hero__scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section__label"> About</p>
+      <h2 class="section__title">Talk is cheap. Show me the code.</h2>
+      <p class="section__subtitle">Engineering focus and background.</p>
+      <div class="about__card">
+        <p class="about__text">
+          I hold a <strong>B.Tech in Computer Science</strong> from Echelon Institute of Technology, backed by a solid foundation from a <strong>Polytechnic Diploma in Computer Engineering</strong>. 
+          <br /><br />
+          I focus on building practical, full-stack applications using C, C++, Python, JavaScript, and Node.js. My work ranges from database-driven Pharmacy Management Systems to real-time WebSocket architectures. I'm certified through HARTRON and multiple NPTEL (IIT) courses, but more importantly, I care about writing code that doesn't break at scale.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education Section ===== -->
+  <section class="section" id="education">
+    <div class="container">
+      <p class="section__label"> Education</p>
+      <h2 class="section__title">Academic Background</h2>
+      <p class="section__subtitle">My formal academic track.</p>
+
+      <div class="education-timeline">
+        <div class="edu-card" data-tilt>
+          <div class="edu-card__badge">🎓</div>
+          <div class="edu-card__content">
+            <h3 class="edu-card__degree">B.Tech — Computer Science & Engineering</h3>
+            <p class="edu-card__school">Echelon Institute of Technology, Faridabad</p>
+            <p class="edu-card__date">Sep 2022 — July 2025</p>
+          </div>
+        </div>
+
+        <div class="edu-card" data-tilt>
+          <div class="edu-card__badge">📘</div>
+          <div class="edu-card__content">
+            <h3 class="edu-card__degree">Polytechnic Diploma — Computer Engineering</h3>
+            <p class="edu-card__school">Raja Jait Singh Govt. Polytechnic College, Faridabad</p>
+            <p class="edu-card__date">Sep 2020 — July 2022</p>
+          </div>
+        </div>
+
+        <div class="edu-card" data-tilt>
+          <div class="edu-card__badge">📖</div>
+          <div class="edu-card__content">
+            <h3 class="edu-card__degree">Higher Secondary — Non-Medical, Computer Science</h3>
+            <p class="edu-card__school">Saraswati Shishu Sadan Sr. Sec. School (HBSE), Faridabad</p>
+            <p class="edu-card__date">April 2019 — March 2020</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <p class="section__label"> Projects</p>
+      <h2 class="section__title">Things I've Built</h2>
+      <p class="section__subtitle">Real-world applications with actual code behind them.</p>
+
+      <div class="projects__grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-cursor="project">
+          <div class="project-card__icon">💊</div>
+          <h3 class="project-card__title">Pharmacy Management System</h3>
+          <p class="project-card__desc">
+            Engineered a desktop application to automate inventory tracking and prescription processing. Built an intuitive GUI and a stock alert system to improve operational efficiency and eliminate manual data entry errors.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Python</span>
+            <span class="tag">Tkinter GUI</span>
+            <span class="tag">Automation</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-cursor="project">
+          <div class="project-card__icon">🛒</div>
+          <h3 class="project-card__title">E-Commerce Website</h3>
+          <p class="project-card__desc">
+            Developed a full-stack e-commerce platform using HTML, CSS, JavaScript, and MySQL. Applied strict MVC architecture to ensure maintainability across product search, cart functionality, and order management.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MVC</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-cursor="project">
+          <div class="project-card__icon">💬</div>
+          <h3 class="project-card__title">Real-Time Chat Application</h3>
+          <p class="project-card__desc">
+            Built a low-latency, multi-user chat application. Utilized Node.js and Socket.io to establish full-duplex WebSocket connections for real-time messaging, room state, and instant event broadcasting.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Socket.io</span>
+            <span class="tag">Express</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills & Certifications Section ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <p class="section__label"> Skills & Certs</p>
+      <h2 class="section__title">Tech Stack</h2>
+      <p class="section__subtitle">The tools I actually know how to use.</p>
+
+      <!-- Certifications -->
+      <h3 class="badges-group-title">Certifications</h3>
+      <div class="badges-wrapper">
+        <div class="badge badge--cert" data-tilt>
+          <span class="badge__icon">🏛️</span>
+          <p class="badge__name">HARTRON</p>
+          <p class="badge__detail">Diploma in Computer Applications</p>
+        </div>
+        <div class="badge badge--cert" data-tilt>
+          <span class="badge__icon">📡</span>
+          <p class="badge__name">NPTEL — IoT</p>
+          <p class="badge__detail">Introduction to Internet of Things</p>
+        </div>
+        <div class="badge badge--cert" data-tilt>
+          <span class="badge__icon">📈</span>
+          <p class="badge__name">NPTEL — Training</p>
+          <p class="badge__detail">Training and Development</p>
+        </div>
+        <div class="badge badge--cert" data-tilt>
+          <span class="badge__icon">📋</span>
+          <p class="badge__name">NPTEL — PM</p>
+          <p class="badge__detail">Project Management for Managers</p>
+        </div>
+      </div>
+
+      <!-- Programming Languages -->
+      <h3 class="badges-group-title">Programming Languages</h3>
+      <div class="badges-wrapper">
+        <div class="badge" data-tilt>
+          <span class="badge__icon">⚙️</span>
+          <p class="badge__name">C</p>
+          <p class="badge__detail">Systems / Fundamentals</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🔧</span>
+          <p class="badge__name">C++</p>
+          <p class="badge__detail">OOP / DSA</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🐍</span>
+          <p class="badge__name">Python</p>
+          <p class="badge__detail">Scripting / Automation</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">⚡</span>
+          <p class="badge__name">JavaScript</p>
+          <p class="badge__detail">ES6+ / Full-Stack</p>
+        </div>
+      </div>
+
+      <!-- Web Technologies -->
+      <h3 class="badges-group-title">Web Technologies</h3>
+      <div class="badges-wrapper">
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🎨</span>
+          <p class="badge__name">HTML5 / CSS3</p>
+          <p class="badge__detail">Semantic / Responsive</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">⚛️</span>
+          <p class="badge__name">React.js</p>
+          <p class="badge__detail">Components / Hooks</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🟢</span>
+          <p class="badge__name">Node.js</p>
+          <p class="badge__detail">Express / REST / WebSocket</p>
+        </div>
+      </div>
+
+      <!-- Databases -->
+      <h3 class="badges-group-title">Databases</h3>
+      <div class="badges-wrapper">
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🗄️</span>
+          <p class="badge__name">MySQL</p>
+          <p class="badge__detail">Relational / SQL</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🍃</span>
+          <p class="badge__name">MongoDB</p>
+          <p class="badge__detail">NoSQL / Document DB</p>
+        </div>
+      </div>
+
+      <!-- Tools & Concepts -->
+      <h3 class="badges-group-title">Tools & Concepts</h3>
+      <div class="badges-wrapper">
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🔀</span>
+          <p class="badge__name">Git / GitHub</p>
+          <p class="badge__detail">Version Control</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">💻</span>
+          <p class="badge__name">VS Code</p>
+          <p class="badge__detail">IDE / Extensions</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">📮</span>
+          <p class="badge__name">Postman</p>
+          <p class="badge__detail">API Testing</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🔄</span>
+          <p class="badge__name">Agile / Scrum</p>
+          <p class="badge__detail">Academic Exposure</p>
+        </div>
+        <div class="badge" data-tilt>
+          <span class="badge__icon">🐧</span>
+          <p class="badge__name">Linux / Ubuntu</p>
+          <p class="badge__detail">OS / CLI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact__card">
+        <h2 class="contact__heading">Let's Build Something</h2>
+        <p class="contact__text">
+          📍 Vill-Sadpura, Sector-109 Faridabad, Haryana<br/>
+          📞 9310530220<br/><br/>
+          I'm always open to new opportunities, collaborations, and interesting conversations. Drop me a message!
+        </p>
+        <div class="contact__links">
+          <a href="mailto:vashisth0052@gmail.com" class="contact__btn" data-cursor="link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Email
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="contact__btn" data-cursor="link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/rahul-vashisth-17514a202" target="_blank" rel="noopener" class="contact__btn" data-cursor="link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">© 2026 Rahul Vashisth · Designed with <span>♥</span> and clean code</p>
+    </div>
+  </footer>
+
+  <!-- ===== Scripts ===== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
